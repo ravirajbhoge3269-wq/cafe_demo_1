@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cafe Resto &amp; Bar</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="brand">
+        <span class="brand-main">Cafe Resto</span>
+        <span class="brand-sub">&amp; Bar</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#hours">Timings</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <!-- Hero / Home Section -->
+      <section id="home" class="hero">
+        <div class="hero-content animate-on-scroll">
+          <p class="eyebrow">Welcome to</p>
+          <h1>
+            Cafe Resto <span class="ampersand">&amp;</span> Bar
+          </h1>
+          <p class="hero-subtitle">
+            Freshly brewed coffee, sizzling burgers, cheesy pizzas, and creamy
+            pasta — all in one cozy corner of your city.
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn primary">View Menu</a>
+            <a href="#hours" class="btn ghost">Check Timings</a>
+          </div>
+          <div class="hero-info">
+            <span>Open daily 11:00 AM – 10:00 PM</span>
+            <span class="divider">•</span>
+            <span>Closed on Mondays</span>
+          </div>
+        </div>
+        <div class="hero-visual animate-on-scroll delay-1">
+          <div class="floating-card">
+            <img
+              src="https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Coffee cup on a table"
+            />
+            <div class="floating-label">Signature blend coffee</div>
+          </div>
+          <div class="floating-orbit orbit-1"></div>
+          <div class="floating-orbit orbit-2"></div>
+          <div class="floating-orbit orbit-3"></div>
+        </div>
+      </section>
+
+      <!-- Menu Section -->
+      <section id="menu" class="menu-section">
+        <div class="section-header animate-on-scroll">
+          <h2>Our Menu</h2>
+          <p>
+            Explore our most-loved coffees, burgers, pizzas, and pastas —
+            crafted to make every visit memorable.
+          </p>
+        </div>
+
+        <div class="menu-grid">
+          <!-- Coffee -->
+          <article class="menu-card animate-on-scroll">
+            <div class="menu-image-wrapper">
+              <img
+                src="https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Cup of coffee"
+              />
+            </div>
+            <div class="menu-body">
+              <h3>Coffee</h3>
+              <ul class="menu-items">
+                <li>
+                  <div>
+                    <span class="item-name">Espresso Shot</span>
+                    <span class="item-desc">Rich single-origin</span>
+                  </div>
+                  <span class="item-price">₹120</span>
+                </li>
+                <li>
+                  <div>
+                    <span class="item-name">Cappuccino</span>
+                    <span class="item-desc">Velvety, topped with foam</span>
+                  </div>
+                  <span class="item-price">₹160</span>
+                </li>
+                <li>
+                  <div>
+                    <span class="item-name">Cafe Latte</span>
+                    <span class="item-desc">Smooth &amp; creamy</span>
+                  </div>
+                  <span class="item-price">₹170</span>
+                </li>
+                <li>
+                  <div>
+                    <span class="item-name">Cold Brew</span>
+                    <span class="item-desc">Slow-brewed over ice</span>
+                  </div>
+                  <span class="item-price">₹190</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Burgers -->
+          <article class="menu-card animate-on-scroll delay-1">
+            <div class="menu-image-wrapper">
+              <img
+                src="https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Burger with fries"
+              />
+            </div>
+            <div class="menu-body">
+              <h3>Burgers</h3>
+              <ul class="menu-items">
+                <li>
+                  <div>
+                    <span class="item-name">Classic Veggie Burger</span>
+                    <span class="item-desc">Crispy patty, lettuce, cheese</span>
+                  </div>
+                  <span class="item-price">₹220</span>
+                </li>
+                <li>
+                  <div>
+                    <span class="item-name">Smoky Paneer Burger</span>
+                    <span class="item-desc">Grilled paneer, house sauce</span>
+                  </div>
+                  <span class="item-price">₹260</span>
+                </li>
+                <li>
+                  <div>
+                    <span class="item-name">Chicken Cheese Burger</span>
+                    <span class="item-desc">Juicy patty, double cheese</span>
+                  </div>
+                  <span class="item-price">₹280</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Pizza -->
+          <article class="menu-card animate-on-scroll delay-2">
+            <div class="menu-image-wrapper">
+              <img
+                src="https://images.pexels.com/photos/1566837/pexels-photo-1566837.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Pizza on wooden board"
+              />
+            </div>
+            <div class="menu-body">
+              <h3>Pizza</h3>
+              <ul class="menu-items">
+                <li>
+                  <div>
+                    <span class="item-name">Margherita</span>
+                    <span class="item-desc">Tomato, basil, mozzarella</span>
+                  </div>
+                  <span class="item-price">₹320</span>
+                </li>
+                <li>
+                  <div>
+                    <span class="item-name">Veggie Overload</span>
+                    <span class="item-desc">Capsicum, olives, corn</span>
+                  </div>
+                  <span class="item-price">₹360</span>
+                </li>
+                <li>
+                  <div>
+                    <span class="item-name">BBQ Chicken</span>
+                    <span class="item-desc">Barbeque sauce, onion</span>
+                  </div>
+                  <span class="item-price">₹390</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Pasta -->
+          <article class="menu-card animate-on-scroll delay-3">
+            <div class="menu-image-wrapper">
+              <img
+                src="https://images.pexels.com/photos/1437267/pexels-photo-1437267.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Pasta in a bowl"
+              />
+            </div>
+            <div class="menu-body">
+              <h3>Pasta</h3>
+              <ul class="menu-items">
+                <li>
+                  <div>
+                    <span class="item-name">Penne Alfredo</span>
+                    <span class="item-desc">Creamy white sauce</span>
+                  </div>
+                  <span class="item-price">₹280</span>
+                </li>
+                <li>
+                  <div>
+                    <span class="item-name">Arrabbiata</span>
+                    <span class="item-desc">Spicy tomato sauce</span>
+                  </div>
+                  <span class="item-price">₹260</span>
+                </li>
+                <li>
+                  <div>
+                    <span class="item-name">Baked Cheese Pasta</span>
+                    <span class="item-desc">Oven-baked, extra cheese</span>
+                  </div>
+                  <span class="item-price">₹310</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Timings Section -->
+      <section id="hours" class="hours-section">
+        <div class="section-header animate-on-scroll">
+          <h2>Cafe Timings</h2>
+          <p>Plan your visit to Cafe Resto &amp; Bar.</p>
+        </div>
+
+        <div class="hours-grid">
+          <div class="hours-card animate-on-scroll">
+            <div class="hours-status">
+              <span class="status-dot"></span>
+              <span class="status-text" id="open-status-text">Today</span>
+            </div>
+            <div class="hours-time">
+              <span class="label">Opening Hours</span>
+              <span class="time">11:00 AM – 10:00 PM</span>
+            </div>
+            <div class="hours-detail">
+              <span class="label">Open Days</span>
+              <span class="value">Tuesday – Sunday</span>
+            </div>
+            <div class="hours-detail closed">
+              <span class="label">Closed</span>
+              <span class="value">Mondays</span>
+            </div>
+          </div>
+          <div class="note-card animate-on-scroll delay-1">
+            <h3>Good to know</h3>
+            <ul>
+              <li>Last food orders taken at 9:30 PM.</li>
+              <li>Takeaway available for all items.</li>
+              <li>Special seasonal menus on weekends.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; <span id="year"></span> Cafe Resto &amp; Bar. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
